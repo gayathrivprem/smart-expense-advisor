@@ -5,7 +5,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from config import DEFAULT_CATEGORIES, ENABLE_SCHEDULER
+from config import DEFAULT_CATEGORIES, ENABLE_SCHEDULER, FRONTEND_ORIGINS
 from database import Base, SessionLocal, engine, ensure_sqlite_migrations
 from models import Category
 from routers import admin_router, auth_router, expense_router, goals_router, import_router, income_router, ml_router, push_router, recurring_router, report_router
@@ -43,10 +43,7 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-    ],
+    allow_origins=FRONTEND_ORIGINS,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
