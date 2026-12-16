@@ -153,22 +153,28 @@ npm run dev
 
 ---
 
-## Free HTTPS Deployment Guide (with Persistent DB & Running Scheduler)
+## Free 24/7 HTTPS Deployment Guide (From GitHub)
 
-Because Web Push requires HTTPS and an always-on scheduler + persistent SQLite disk, pair your backend with a persistent volume (or external Postgres database):
+This repository includes deployment configs (`render.yaml`, `frontend/vercel.json`, and `frontend/public/_redirects`) so you can connect **https://github.com/gayathrivprem/smart-expense-advisor** directly to cloud hosting:
 
-1. **Backend on Render (Web Service + Persistent Disk)**
-   - Create a Web Service pointing to `backend/` (Python 3.11+).
-   - **Build Command:** `pip install -r requirements.txt`
-   - **Start Command:**
-     ```bash
-     python setup_admin.py && uvicorn main:app --host 0.0.0.0 --port $PORT --workers 1
-     ```
-     > **Important:** Keep `--workers 1` so `APScheduler` runs in a single process and never dispatches duplicate timed push alerts.
-   - **Persistent SQLite Storage:** Mount a Persistent Disk at `/var/data` (or use a free external Postgres DB on Neon/Supabase by setting `DATABASE_URL`) and set `DATABASE_URL=sqlite:////var/data/expense_tracker.db` so user data and push subscriptions survive restarts.
-   - **Environment Variables:** Set `JWT_SECRET_KEY`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT=mailto:your-email@example.com`, `ENABLE_SCHEDULER=true`, and `FRONTEND_ORIGINS=https://your-frontend-domain.com`.
-   - **Keeping the Free Scheduler Awake:** Free tiers on Render sleep after ~15 minutes of inactivity. Set up a free external HTTP uptime ping (e.g., UptimeRobot or cron-job.org hitting `GET /api/health` every 5 minutes) so the FastAPI `APScheduler` job stays active for timed reminders.
+1. **Free Database (Recommended for Render Free Tier): Neon or Supabase PostgreSQL**
+   - Render's free Web Service resets local disk files on redeploy, so create a free PostgreSQL database on [Neon](https://neon.tech) or [Supabase](https://supabase.com) (or attach a paid Render Persistent Disk at `/var/data` with `DATABASE_URL=sqlite:////var/data/expense_tracker.db`).
+   - Copy the PostgreSQL connection string (`postgresql://...`).
 
-2. **Frontend on Vercel / Cloudflare Pages / Netlify (Free HTTPS)**
-   - Point the project root to `frontend/`, build command `npm run build`, output directory `dist`.
-   - Set environment variable `VITE_API_URL=https://your-backend.onrender.com/api` (used by `src/api/client.js`) or configure an HTTPS `/api/*` rewrite rule to your backend URL.
+2. **Backend on Render (Deploy via Included `render.yaml`)**
+   - Sign in to [Render](https://render.com) with GitHub and choose **New + -> Blueprint**.
+   - Select **`gayathrivprem/smart-expense-advisor`**. Render reads [render.yaml](render.yaml) automatically:
+     - **Build Command:** `pip install -r requirements.txt`
+     - **Start Command:** `python setup_admin.py && uvicorn main:app --host 0.0.0.0 --port $PORT --workers 1` (`--workers 1` keeps `APScheduler` single-instance so push alerts never duplicate).
+   - Fill in the prompted environment variables:
+     - `DATABASE_URL`: your Neon/Supabase PostgreSQL URI
+     - `ADMIN_PASSWORD`: your admin password
+     - `VAPID_PUBLIC_KEY` & `VAPID_PRIVATE_KEY`: generated locally via `python backend/generate_vapid.py --write`
+     - `FRONTEND_ORIGINS`: your deployed frontend URL (for example `https://smart-expense-advisor.vercel.app`)
+   - *(Optional)* To keep the Render free instance awake for timed push reminders, ping `GET https://<your-render-service>.onrender.com/api/health` every 5 minutes using UptimeRobot or cron-job.org.
+
+3. **Frontend on Vercel / Cloudflare Pages / Netlify (Free HTTPS)**
+   - Import **`gayathrivprem/smart-expense-advisor`** on [Vercel](https://vercel.com) or [Cloudflare](https://dash.cloudflare.com).
+   - **Root Directory:** `frontend` | **Build Command:** `npm run build` | **Output Directory:** `dist`
+   - **Environment Variable:** `VITE_API_URL=https://<your-render-service>.onrender.com/api`
+   - SPA route refreshes (`/login`, `/dashboard`, `/settings`) are handled automatically by `frontend/vercel.json` and `frontend/public/_redirects`.

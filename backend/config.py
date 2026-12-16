@@ -20,10 +20,13 @@ ALGORITHM = os.getenv("ALGORITHM", "HS256")
 ACCESS_TOKEN_EXPIRE_MINUTES = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "1440"))
 
 # Always resolve relative SQLite path inside backend/ so running from any folder uses the same DB
-_raw_db_url = os.getenv("DATABASE_URL", "sqlite:///./expense_tracker.db")
+_raw_db_url = os.getenv("DATABASE_URL", "sqlite:///./expense_tracker.db").strip()
 if _raw_db_url.startswith("sqlite:///./"):
     _db_file = _raw_db_url.replace("sqlite:///./", "")
     DATABASE_URL = f"sqlite:///{(BASE_DIR / _db_file).as_posix()}"
+elif _raw_db_url.startswith("postgres://"):
+    # SQLAlchemy 2.x requires the postgresql:// scheme
+    DATABASE_URL = _raw_db_url.replace("postgres://", "postgresql://", 1)
 else:
     DATABASE_URL = _raw_db_url
 
