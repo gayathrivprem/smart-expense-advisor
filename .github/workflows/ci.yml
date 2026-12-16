@@ -33,7 +33,8 @@ jobs:
               login = client.post('/api/auth/login', json={'email': 'demo@expensetracker.com', 'password': 'Demo@12345'})
               assert login.status_code == 200
               headers = {'Authorization': 'Bearer ' + login.json()['access_token']}
-              assert client.get('/api/ml/predict', headers=headers).status_code == 200
+              assert client.get('/api/predictions', headers=headers).status_code == 200
+              assert client.get('/api/anomalies', headers=headers).status_code == 200
               assert client.get('/api/push/vapid-public-key', headers=headers).status_code == 200
           print('CI API smoke test passed!')
           EOF
