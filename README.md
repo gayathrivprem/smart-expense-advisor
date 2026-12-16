@@ -1,5 +1,9 @@
 # AI-Based Smart Expense Prediction and Financial Advisor
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/gayathrivprem/smart-expense-advisor?quickstart=1)
+
+> **Run directly in GitHub:** Click **Open in GitHub Codespaces** above (`.devcontainer/devcontainer.json` automatically installs Python/Node dependencies, generates VAPID keys, seeds the demo data, and starts both servers on ports `8000` and `5173`).
+
 A BCA final-year full-stack web application built with **React (Vite + Tailwind CSS + Recharts + Axios)**, **FastAPI + SQLAlchemy + SQLite**, and real **scikit-learn / pandas / numpy** machine learning models.
 
 ## Folder Structure
