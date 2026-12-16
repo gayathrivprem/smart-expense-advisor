@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <!-- Main sweeping sage stem -->
+  <path d="M24 296 C62 248, 108 206, 178 164 C216 140, 250 108, 286 64" stroke="#8eb69b" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M108 212 C122 172, 134 134, 132 92" stroke="#9ec4ab" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M172 168 C206 176, 242 184, 280 182" stroke="#9ec4ab" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Sage leaves -->
+  <ellipse cx="76" cy="242" rx="22" ry="9" transform="rotate(-48 76 242)" fill="#9ec4ab" fill-opacity="0.82"/>
+  <ellipse cx="96" cy="246" rx="18" ry="8" transform="rotate(14 96 246)" fill="#b8d8c2" fill-opacity="0.85"/>
+  <ellipse cx="146" cy="186" rx="20" ry="8.5" transform="rotate(-30 146 186)" fill="#9ec4ab" fill-opacity="0.8"/>
+  <ellipse cx="222" cy="176" rx="19" ry="8" transform="rotate(12 222 176)" fill="#b8d8c2" fill-opacity="0.82"/>
+  <ellipse cx="242" cy="108" rx="18" ry="7.5" transform="rotate(-45 242 108)" fill="#9ec4ab" fill-opacity="0.78"/>
+  <ellipse cx="122" cy="144" rx="16" ry="7" transform="rotate(-68 122 144)" fill="#b8d8c2" fill-opacity="0.82"/>
+
+  <!-- Pastel Blush 5-Petal Blossom -->
+  <g transform="translate(182 158)">
+    <ellipse cx="0" cy="-22" rx="12" ry="19" fill="#f4b8c8"/>
+    <ellipse cx="21" cy="-7" rx="12" ry="19" transform="rotate(72 21 -7)" fill="#f7c7d4"/>
+    <ellipse cx="13" cy="18" rx="12" ry="19" transform="rotate(144 13 18)" fill="#f4b8c8"/>
+    <ellipse cx="-13" cy="18" rx="12" ry="19" transform="rotate(216 -13 18)" fill="#f7c7d4"/>
+    <ellipse cx="-21" cy="-7" rx="12" ry="19" transform="rotate(288 -21 -7)" fill="#f4b8c8"/>
+    <circle cx="0" cy="0" r="8.5" fill="#e9c496"/>
+    <circle cx="-2" cy="-2" r="2.2" fill="#f7e4c6"/>
+  </g>
+
+  <!-- Lavender Blossom -->
+  <g transform="translate(132 88)">
+    <ellipse cx="0" cy="-16" rx="9" ry="14" fill="#c8b6e2"/>
+    <ellipse cx="15" cy="-5" rx="9" ry="14" transform="rotate(72 15 -5)" fill="#d6c8eb"/>
+    <ellipse cx="9" cy="13" rx="9" ry="14" transform="rotate(144 9 13)" fill="#c8b6e2"/>
+    <ellipse cx="-9" cy="13" rx="9" ry="14" transform="rotate(216 -9 13)" fill="#d6c8eb"/>
+    <ellipse cx="-15" cy="-5" rx="9" ry="14" transform="rotate(288 -15 -5)" fill="#c8b6e2"/>
+    <circle cx="0" cy="0" r="6" fill="#f4d6b8"/>
+  </g>
+
+  <!-- Soft Blue Cluster -->
+  <g transform="translate(282 182)">
+    <circle cx="0" cy="-10" r="7.5" fill="#a8c7ea"/>
+    <circle cx="10" cy="0" r="7.5" fill="#bcd5f1"/>
+    <circle cx="0" cy="10" r="7.5" fill="#a8c7ea"/>
+    <circle cx="-10" cy="0" r="7.5" fill="#bcd5f1"/>
+    <circle cx="0" cy="0" r="4.5" fill="#f5dfb9"/>
+  </g>
+
+  <!-- Delicate Blush & Blue Buds -->
+  <g transform="translate(286 64)">
+    <ellipse cx="0" cy="-8" rx="7" ry="11" transform="rotate(22)" fill="#a8c7ea"/>
+    <ellipse cx="8" cy="2" rx="6" ry="9.5" transform="rotate(48 8 2)" fill="#f4b8c8"/>
+  </g>
+  <circle cx="62" cy="274" r="6" fill="#c8b6e2" fill-opacity="0.85"/>
+  <circle cx="242" cy="222" r="5" fill="#f4b8c8" fill-opacity="0.8"/>
+</svg>

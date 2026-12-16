@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 260" fill="none">
+  <!-- Slender vertical edge sprig -->
+  <path d="M92 246 C86 196, 94 148, 86 98 C82 68, 72 44, 62 24" stroke="#95bda2" stroke-width="1.9" stroke-linecap="round"/>
+  <ellipse cx="76" cy="204" rx="15" ry="6.5" transform="rotate(32 76 204)" fill="#b8d8c2" fill-opacity="0.82"/>
+  <ellipse cx="104" cy="176" rx="15" ry="6.5" transform="rotate(-30 104 176)" fill="#9ec4ab" fill-opacity="0.82"/>
+  <ellipse cx="74" cy="128" rx="14" ry="6" transform="rotate(36 74 128)" fill="#b8d8c2" fill-opacity="0.8"/>
+
+  <!-- Lavender Flower -->
+  <g transform="translate(88 94)">
+    <ellipse cx="0" cy="-14" rx="8" ry="13" fill="#c8b6e2"/>
+    <ellipse cx="13" cy="-4" rx="8" ry="13" transform="rotate(72 13 -4)" fill="#d8cbf0"/>
+    <ellipse cx="8" cy="11" rx="8" ry="13" transform="rotate(144 8 11)" fill="#c8b6e2"/>
+    <ellipse cx="-8" cy="11" rx="8" ry="13" transform="rotate(216 -8 11)" fill="#d8cbf0"/>
+    <ellipse cx="-13" cy="-4" rx="8" ry="13" transform="rotate(288 -13 -4)" fill="#c8b6e2"/>
+    <circle cx="0" cy="0" r="5" fill="#efd2a6"/>
+  </g>
+
+  <!-- Blush & Blue Buds -->
+  <circle cx="60" cy="24" r="6.5" fill="#f4b8c8"/>
+  <circle cx="110" cy="144" r="5" fill="#a8c7ea"/>
+  <circle cx="64" cy="64" r="4.5" fill="#f7c7d4"/>
+</svg>

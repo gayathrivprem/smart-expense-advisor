@@ -1,0 +1,172 @@
+description,category
+lunch at restaurant,Food
+dinner with friends,Food
+masala dosa breakfast,Food
+zomato food delivery,Food
+swiggy lunch order,Food
+coffee and snacks at cafe,Food
+biryani parcel,Food
+college canteen lunch,Food
+pizza and cold drink,Food
+evening tea and samosa,Food
+bakery cake and pastry,Food
+office lunch box,Food
+south indian thali,Food
+ice cream dessert,Food
+street food chaat,Food
+uber cab ride to office,Travel
+ola auto rickshaw fare,Travel
+metro train ticket,Travel
+bus pass monthly recharge,Travel
+irctc railway ticket booking,Travel
+flight ticket to delhi,Travel
+airport cab fare,Travel
+auto ride to railway station,Travel
+intercity volvo bus ticket,Travel
+cab ride home,Travel
+train reservation ticket,Travel
+local train pass,Travel
+rickshaw fare,Travel
+taxi to airport,Travel
+ferry boat ticket,Travel
+amazon online shopping,Shopping
+flipkart order shoes,Shopping
+new shirt and jeans,Shopping
+myntra clothes purchase,Shopping
+mobile phone case and charger,Shopping
+headphone purchase online,Shopping
+gift for birthday,Shopping
+footwear sandals purchase,Shopping
+watch strap and accessories,Shopping
+home decor curtains,Shopping
+backpack bag purchase,Shopping
+bedsheet and pillow cover,Shopping
+electronics mouse keyboard,Shopping
+jacket winter wear,Shopping
+sunglasses purchase,Shopping
+college tuition fee,Education
+semester exam fee,Education
+python programming textbook,Education
+udemy online course,Education
+notebook pen stationery,Education
+xerox and printing notes,Education
+coaching class fee,Education
+reference books purchase,Education
+library membership fee,Education
+coursera certificate course,Education
+project binding and print,Education
+calculator scientific purchase,Education
+workshop registration fee,Education
+college lab manual,Education
+dictionary and study guide,Education
+doctor consultation fee,Healthcare
+apollo pharmacy medicines,Healthcare
+blood test diagnostic lab,Healthcare
+dental checkup clinic,Healthcare
+fever tablets and syrup,Healthcare
+eye checkup and glasses,Healthcare
+hospital OPD bill,Healthcare
+physiotherapy session,Healthcare
+vitamin supplements chemist,Healthcare
+first aid bandage medical,Healthcare
+health checkup package,Healthcare
+skin dermatologist visit,Healthcare
+x-ray scan clinic,Healthcare
+prescription medicines,Healthcare
+clinic visit doctor,Healthcare
+electricity bill payment,Bills
+mobile postpaid recharge,Bills
+wifi broadband internet bill,Bills
+water supply bill,Bills
+dth tv recharge,Bills
+lpg gas cylinder booking,Bills
+jio prepaid mobile recharge,Bills
+airtel fiber bill,Bills
+society maintenance bill,Bills
+piped gas bill payment,Bills
+credit card utility bill,Bills
+landline telephone bill,Bills
+municipal property bill,Bills
+cable tv monthly bill,Bills
+bescom power bill,Bills
+movie ticket pvr,Entertainment
+netflix monthly subscription,Entertainment
+spotify music subscription,Entertainment
+amazon prime renewal,Entertainment
+bowling alley weekend,Entertainment
+amusement park ticket,Entertainment
+concert live show ticket,Entertainment
+video game purchase,Entertainment
+popcorn and movie show,Entertainment
+youtube premium plan,Entertainment
+cricket match stadium ticket,Entertainment
+bowling and arcade games,Entertainment
+hotstar ott subscription,Entertainment
+museum entry ticket,Entertainment
+weekend outing cinema,Entertainment
+monthly house rent,Rent
+pg hostel room rent,Rent
+apartment rent transfer,Rent
+flat rent payment,Rent
+hostel accommodation fee,Rent
+room rent to landlord,Rent
+shared flat rent,Rent
+studio apartment rent,Rent
+house lease monthly rent,Rent
+1bhk flat rent,Rent
+rent deposit payment,Rent
+pg monthly rent,Rent
+bike loan emi,EMI
+laptop emi installment,EMI
+education loan emi,EMI
+home loan monthly emi,EMI
+mobile phone emi payment,EMI
+personal loan emi,EMI
+car loan monthly emi,EMI
+credit card emi installment,EMI
+appliance emi bajaj finserv,EMI
+scooter monthly emi,EMI
+tv emi installment,EMI
+two wheeler loan emi,EMI
+petrol for bike,Fuel
+diesel fuel car,Fuel
+indian oil petrol pump,Fuel
+hp petrol station refill,Fuel
+bharat petroleum fuel,Fuel
+cng gas refill car,Fuel
+scooter petrol tank full,Fuel
+shell petrol refill,Fuel
+bike fuel 500,Fuel
+two wheeler petrol,Fuel
+car petrol refill,Fuel
+fuel pump petrol,Fuel
+vegetables and fruits market,Groceries
+milk curd paneer dairy,Groceries
+dmart monthly groceries,Groceries
+bigbasket grocery delivery,Groceries
+rice wheat flour dal oil,Groceries
+supermarket provisions,Groceries
+eggs bread butter,Groceries
+zepto instant groceries,Groceries
+blinkit kitchen supplies,Groceries
+sugar tea powder spices,Groceries
+onion tomato potato market,Groceries
+cooking oil and pulses,Groceries
+kirana store ration,Groceries
+household detergent soap,Groceries
+fresh produce supermarket,Groceries
+haircut at salon,Others
+courier parcel postage,Others
+charity donation temple,Others
+laundry and dry cleaning,Others
+pet food and care,Others
+key duplicate locksmith,Others
+tailor stitching charges,Others
+miscellaneous petty cash,Others
+document notarization fee,Others
+atm cash withdrawal fee,Others
+repair watch and umbrella,Others
+car wash service,Others
+plumber repair visit,Others
+electrician switch repair,Others
+bank service charge,Others

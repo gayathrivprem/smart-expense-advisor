@@ -1,0 +1,27 @@
+# Environment variables & secrets (keep .env.example)
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# Python & SQLite
+__pycache__/
+*.py[cod]
+*.sqlite
+*.sqlite3
+*.db
+.venv/
+venv/
+
+# Node & Frontend build artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dev-dist/
+.vite/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
